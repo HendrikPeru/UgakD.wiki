@@ -10,4 +10,6 @@ parimad hooajad & episoodid: 3-osaline nimekiri sarja parimatest hooaegadest ja 
 
 info kõrvaltegelaste kohta: lehel on tahaplaanile jäänud tegelased, kes väärivad tunnustamist, koos nende humoorikate ütluste ja illustreerivate piltidega. Leheküljel alla kerides leiab ka nupud esimesele ja teisele lehele. 
 
+Igal lehel on kasutatud ühtset värvistiili ning fonti. 
+
 Loodame, et veebileht pakub Teile rõõmu ning avastate huvitavaid fakte sarja "The Office" kohta. Saate seda külastada aadressil: https://kodu.ut.ee/~hperu/UgakD/Pealeht.html
